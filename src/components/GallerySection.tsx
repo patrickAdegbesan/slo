@@ -1,5 +1,9 @@
 import { Sparkles } from "lucide-react";
 
+// Import local images
+import photo8_03 from "../assets/photo_8_2025-12-15_00-48-03.jpg";
+import photo8_16 from "../assets/photo_8_2025-12-15_00-48-16.jpg";
+
 const galleryImages = [
   {
     url: "https://images.unsplash.com/photo-1740389702840-47f59e6f232e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBoYWlyJTIwZXh0ZW5zaW9ucyUyMGJsYWNrJTIwd29tYW58ZW58MXx8fHwxNzY1NzUwNDAzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
@@ -7,7 +11,7 @@ const galleryImages = [
     size: "large"
   },
   {
-    url: "src/assets/photo_8_2025-12-15_00-48-03.jpg",
+    url: photo8_03,
     alt: "Professional braids",
     size: "medium"
   },
@@ -22,7 +26,7 @@ const galleryImages = [
     size: "large"
   },
   {
-    url: "src/assets/photo_8_2025-12-15_00-48-16.jpg",
+    url: photo8_16,
     alt: "Luxury lifestyle",
     size: "medium"
   },
